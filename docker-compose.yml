@@ -1,0 +1,10 @@
+services:
+  web:
+    image: nextjs-week10-app:local
+    container_name: nextjs-week10-container
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=${DATABASE_URL}
+    restart: unless-stopped
